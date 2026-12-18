@@ -1,0 +1,15 @@
+### Response Check ( GATEWAY )
+GET http://localhost:8000/
+
+### AUTH SERVICE
+GET http://localhost:8000/auth
+
+### ORDER SERVICE
+GET http://localhost:8000/order
+
+### PRODUCT SERVICE
+GET http://localhost:8000/product
+
+#
+# ------------------------------------------------ REFS
+#

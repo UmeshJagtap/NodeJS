@@ -1,0 +1,6 @@
+RUN like ME
+
+Terminal commands:
+cd .\advanced-backend-course\system-design\phase2\backend\gateway
+node index.js
+

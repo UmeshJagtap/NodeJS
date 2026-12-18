@@ -390,3 +390,23 @@ After BIOS reset :-  !!!!!!!!!!!
 Virtualization is disabled in firmware
 Windows reports that its hypervisor is not running and 
 that hardware virtualization is turned off in this computer's UEFI or BIOS firmware. 
+
+---------------------------------------------------------------------------------------------
+
+Added Microservices Architecture
+https://app.eraser.io/workspace/PT00D9arSpytCVU2xIHq  >>  Architecture Diagram
+
+Microservices
+Users >> API Gateway >>  (Auth Service / Product Service / Order Service)
+
+Horizontal Scaling with Microservices
+Users 
+  >> Load Balancer 
+      >> API Gateway
+        >> Auth Service
+        >> Product Service
+        >> Order Service
+      >> API Gateway
+        >> Auth Service
+        >> Product Service
+        >> Order Service

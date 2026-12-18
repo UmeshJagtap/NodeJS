@@ -1,0 +1,10 @@
+RUN like ME
+
+Terminal commands:
+cd .\advanced-backend-course\system-design\phase2\backend\services\auth
+node index.js
+cd .\advanced-backend-course\system-design\phase2\backend\services\order
+node index.js
+cd .\advanced-backend-course\system-design\phase2\backend\services\product
+node index.js
+

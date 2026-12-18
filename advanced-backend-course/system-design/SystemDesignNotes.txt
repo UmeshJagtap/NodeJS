@@ -410,3 +410,6 @@ Users
         >> Auth Service
         >> Product Service
         >> Order Service
+
+Start from Gateway Docker file
+-- 8:55:00

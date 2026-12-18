@@ -200,3 +200,6 @@ https://explainshell.com/
 // TODO : -<+>-
 // Node JS Full Course 2025 | Microservices, Redis, CI CD, Docker, VPS Hosting | Hostinger | Part 2
 https://www.youtube.com/watch?v=_f7h6xQXiLA
+
+// How Docker, Kubernetes, Redis, Kafka & Prometheus Fit Together in One Application
+https://www.youtube.com/watch?v=h3St8AXYwCs

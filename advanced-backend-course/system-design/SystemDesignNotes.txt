@@ -238,7 +238,7 @@ http {
 >> docker compose up --build
 
 >> server1-1  | Error connecting to MongoDB: MongooseServerSelectionError: Could not connect to any servers in your MongoDB Atlas cluster.
-   -- Check wheather the IP is whitelisted [ Dataase > Clusters > Connect > Drivers and Client Libraries ]
+   -- Check wheather the IP is whitelisted [ Database > Clusters > Connect > Drivers and Client Libraries ]
 
 
 
@@ -382,8 +382,9 @@ Horizontal Scaling
     API Gateway  ( Auth Service | Product Service | Order Service)
     API Gateway  ( Auth Service | Product Service | Order Service)
 
-Implementing Practically :
-8:22:00
+Implementing Practically :  system design > phase2
+
+---------------------------------------------------------------------------------------------
 
 START >>>>>
 After BIOS reset :-  !!!!!!!!!!!
@@ -402,14 +403,130 @@ Users >> API Gateway >>  (Auth Service / Product Service / Order Service)
 Horizontal Scaling with Microservices
 Users 
   >> Load Balancer 
-      >> API Gateway
+      >> API Gateway 1
         >> Auth Service
         >> Product Service
         >> Order Service
-      >> API Gateway
+      >> API Gateway 2
         >> Auth Service
         >> Product Service
         >> Order Service
 
-Start from Gateway Docker file
--- 8:55:00
+Database
+  Replica1  A-Z 1-100   has full data as primary, but consists old data
+  Replica2  A-Z 1-100
+  Sharding
+    Shard1  A-L 1-50
+    Shard2  M-Z 51-100
+
+Database  --Primary
+  Replicas  A-Z 1-100  --Secondary
+  Replicas  A-Z 1-100  --Secondary
+
+Mostly Read's are performed on DB Replicas (90% of times)
+and Write's are done on Primary Databases or Shards for consistenty (10% of times)
+
+
+Database Scaling: ----------------------------------<<  ( *v* )
+
+Defination 
+Database Scaling ka matlab:
+    Database ko itna powerful banana ki wo zyada users, zyada requests aur zyada data handle kar sake
+
+Database Scaling
+  Vertical Scaling 
+    Before Scaling   [#] 2CPU, 8 GB RAM
+    After Scaling    [#] 8CPU, 64 GB RAM
+
+  Horizontal Scaling
+    Before Scaling   [#] 2CPU, 8 GB RAM
+    After Scaling    [#1#] 2CPU, 8 GB RAM  [#2#] 2CPU, 8 GB RAM  [#3#] 2CPU, 8 GB RAM
+
+Replication
+    Same data multiple DB servers pe copy hota hai.
+    
+    Architecture
+
+    App  ---->   Primary DB
+                     |
+              |---------------|       
+          Secondary        Secondary (Replica's)
+
+Important Roles
+Server        Work
+Primary       Writes
+Secondary     Reads + backup
+
+Read Scaling
+    Read load distribution with Replication
+    Replication distributesread traffic across multiple replica nodes
+
+    Single DB    -- 10K requests
+    Replica1     --  5K requests
+    Replica2     --  5K requests
+
+Sharding 
+    Ab maan lo:
+      Data itself bohot huge ho gaya
+      Single DB storage bhi handle nahi kar paa raha
+      Tab use hota hai: Sharding
+    
+    Sharding Meaning:
+      Data ko divide karna multiple databases me.
+
+    Example
+      User split 
+        Users  1-1M     --> Shard 1    
+        Users  1M-2M    --> Shard 2     
+        Users  2M-3M    --> Shard 3    
+
+    Diagram 
+      Router ---->  Shard1 | Shard2 | Shard3
+
+    Sharding Solves
+      [*] write scaling  
+      [*] huge data  
+      [*] storage scaling
+
+Replication vs Sharding
+
+Feature          Replication          Sharding
+----------------------------------------------
+Purpose          Read scaling         Write/data scaling
+Data             Same copy            Divided
+Storage          Repeated             Distributed
+Complexity       Easier               Harder
+
+
+Real Production Setup
+  Companies dono combine karti hain..
+
+  Architecture
+
+            App
+             |
+        Load Balancer
+             |
+          MongoDB
+             |
+    |-----------------|
+  Shard 1           Shard 2
+Replica Set       Replica Set
+
+MongoDB Atlas
+  View Monitoring > Overview > Region
+    ac-k9    SECONDARY
+    ac-z7    SECONDARY
+    fg-e3    PRIMARY
+
+  To implementing sharding we need to go with paid plan.
+
+
+To wrap up,
+System Design can be different according to different use-cases
+Ex: Youtube   ---designed to handle unpredictable traffic
+    Hotstar   ---designed to handle predictable traffic (Cricket match)
+    Nexflix   ---was down once due to high traffic, on Staranger Things Finale
+
+
+---------------------- X o X ----------------------

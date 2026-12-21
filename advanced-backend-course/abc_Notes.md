@@ -1,6 +1,9 @@
 === docker ===
---docker run -it test_image
+--docker run -it test_image ..a running container will be created
 --docker exec -it test-image bash
+--docker start my_container_name
+--docker stop my_container_name
+--docker rm my_container
 --Dockerfile, .dockerignore
 --docker build ( docker build -t test-image . )
 --docker port mapping ( docker run -p 8000:7000 myapp )
@@ -25,6 +28,9 @@ docker run -it -e PORT=8000 --network ayush virtualcode27/test-image
 --docker volumes
 docker run -it -v "D:\docker volumes:/app/models" virtualcode27/test-image (Bind Mount)
 docker run -it -v "ayush:/app/models" virtualcode27/test-image (Named Volume)
+
+docker compose up --build
+docker compose down
 
 === redis ===
 
@@ -69,8 +75,6 @@ async (job) => { const email = job.data.email; await sendEmail(email); },
 );
 
 === system-design ===
-
-7:30:00
 
 Dockerfile will make a image for server,
 and that image will be used.

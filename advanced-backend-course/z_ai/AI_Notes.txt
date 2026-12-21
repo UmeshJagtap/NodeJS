@@ -1,0 +1,39 @@
+AI Full Course
+    - LLM
+    - Langchain
+    - LangGraph
+    - RAG
+    - Vector DB
+
+Cloud Deployment
+    - AWS
+    - CI/CD Pipeline
+
+
+[User] >>---  write prompt  -->[Chatgpt/geminin/claude]
+      <-- receive response ---<< 
+
+what is js ?  ---> generate response  >> System
+
+[Chatgpt/geminin/claude]   (System)  i.e LLM
+LLM --Large Language Model
+
+--GPT (open ai)
+--gemini (google)
+--claude (anthropic)
+
+NOTE >>> Diagrams on https://app.eraser.io/workspace/jwCPiMgyzMS3syj886hD
+
+What is an LLM ?
+LLM stands for Large Language Model.
+It is an AI model trained on massive amounts of text data to understand and generate human language.
+Examples:
+* OpenAI GPT models
+* Anthropic claude
+* Google Gemini
+* Meta Llama
+
+Implementing Practically !!!!
+
+
+

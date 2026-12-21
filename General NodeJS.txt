@@ -166,7 +166,7 @@ Stack Overflow
   --Use CDN + HTTP/2
 
 // 
-// tRPC -- -<+>- --
+// tRPC -- -<+>- -- microservices, calls in binary, low mem messaging
 //
 
 // Client side

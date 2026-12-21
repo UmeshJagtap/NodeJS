@@ -1,0 +1,39 @@
+Quick Run :
+\docker\docker_phase1>
+docker build -t test-image .
+----->> test_image created
+docker run -it -e PORT=7000 -p 8000:7000 docker_p1
+----->> a new container like "serene_goldstine", and automatically stats running
+docker stop serene_goldstine
+docker rm serene_goldstine
+
+-----------------------------------------------( In Detail )
+-------------------(_v_)
+
+Terminal Command :-
+C:\Users\ZUK\Documents\GitHub\NodeJS\advanced-backend-course\docker\docker_phase1> docker build -t test-image .
+
+Note : here -t is tag, we give image_name aka test-image, followed by path i.e "."
+
+C:\Users\ZUK\Documents\GitHub\NodeJS\advanced-backend-course\docker\docker_phase1>
+docker run -it test-image
+Note : this will create a new container like "modest_boyd"
+
+C:\Users\ZUK\Documents\GitHub\NodeJS\advanced-backend-course\docker\docker_phase1>
+docker exec -it modest_boyd bash
+root@1d7ba9242362:/app# ls
+root@1d7ba9242362:/app# cat index.js
+Note : here we can verify the files in docker
+
+C:\Users\ZUK\Documents\GitHub\NodeJS\advanced-backend-course\docker\docker_phase1>
+docker run -it -e PORT=7000 -p 8000:7000 docker_p1
+.. aka -e denotes environment variable, -p denotes port mapping
+
+-----------------------------------------------(Other trials)
+If below is tried,
+docker run -it -e PORT=7000 -p 8000:7000 --network host docker_p1
+
+Note : !!!!!
+
+1. Docker ignores -p with --network host: When using host networking, port mapping (-p 8000:7000) is completely ignored. Your container shares the host's network directly, meaning the app is actually listening on port 7000, not 8000.
+2. Localhost binding inside the container: If your app inside docker_p1 is configured to listen on 127.0.0.1 (localhost) instead of 0.0.0.0, it won't accept connections from outside the container when using standard bridge networking.

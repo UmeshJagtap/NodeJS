@@ -343,7 +343,7 @@ services:
   ports:
    - 6379:6379
 
->> level1\phase2
+>> level1\phase2 aka docker\phase2
 Terminal:
 docker compose up
 

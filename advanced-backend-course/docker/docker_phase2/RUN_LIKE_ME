@@ -1,4 +1,4 @@
-PS C:\Users\ZUK\Documents\GitHub\NodeJS\advanced-backend-course\docker\phase2> 
+cd .\advanced-backend-course\docker\docker_phase2
 docker compose up --build
 docker compose down
 

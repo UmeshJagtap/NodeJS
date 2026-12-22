@@ -4,9 +4,9 @@ services:
     ports:
       - 6379:6379
 
-  backend_with_redis:
-    build: ./redis_phase1
-    env_file:
-      - ./redis_phase1/.env
-    ports:
-      - 8000:8000
+  # backend_with_redis:
+  #   build: ./redis_phase1
+  #   env_file:
+  #     - ./redis_phase1/.env
+  #   ports:
+  #     - 8000:8000

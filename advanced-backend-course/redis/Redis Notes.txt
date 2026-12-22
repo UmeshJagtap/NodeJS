@@ -501,11 +501,11 @@ Use Case		         Example
 ------------------------------------------
 
 
-### <<<<<<-------- START / RUN --------- ( redis/phase1 RUN INSTRUCTIONS )
+### <<<<<<-------- START / RUN --------- ( redis/redis_phase1 RUN INSTRUCTIONS )
 
 terminal1 $ docker compose up
-terminal1 $ npm run dev
-terminal1 $ npm run queue
+terminal2 $ npm run dev
+terminal3 $ npm run queue
 
 Valkey is an open source (BSD) high-performance key/value datastore
 https://valkey.io/

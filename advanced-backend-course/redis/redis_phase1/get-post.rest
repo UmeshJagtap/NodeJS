@@ -41,7 +41,7 @@ Content-Type: application/json; charset=utf-8
 
 {
     "email": "rupesh@gmail.com",
-    "otp": "682666"
+    "otp": "912242"
 }
 
 

@@ -1,0 +1,23 @@
+### <<<<<<-------- START / RUN --------- ( redis/redis_phase1 RUN INSTRUCTIONS )
+
+cd .\advanced-backend-course\redis
+terminal1 $ docker compose up
+cd .\advanced-backend-course\redis\redis_phase1
+terminal2 $ npm run dev
+terminal3 $ npm run queue
+
+## For Ref
+
+PS C:\Users\ZUK\Documents\GitHub\NodeJS\advanced-backend-course\docker\phase2>
+docker compose up --build
+docker compose down
+
+## Trying curl command
+
+\advanced-backend-course\redis\redis_phase1> $ curl --request POST \ --url http://localhost:8000/create \ --header 'content-type: application/json' \ --data '{"name":"testing_234"}'
+
+\advanced-backend-course\redis\redis_phase1> $ curl --request POST \ --url http://localhost:8000/create \ --header 'content-type: application/json' \ --data '{"name":"testing_234","email":"erfrf@gmail.com","password":"se434erww34f6@User#8723"}'
+
+curl: (3) URL rejected: Bad hostname
+curl: (6) Could not resolve host: application
+curl: (3) URL rejected: Bad hostname

@@ -3,6 +3,7 @@
 
 Advanced Backend + AI Full Course 🚀 | Docker, Redis, System Design, AWS, RAG, LangChain
 https://www.youtube.com/watch?v=_itqpLVS660
+Ref : https://github.com/Virtualcode-yt/Advanced-Backend--Course/blob/main/level3/phase1/nginx/nginx.conf
 
 Advanced Backend + AI Full Course 🚀 | Part 2 | LangChain, LangGraph, RAG, Vector DB, AWS & CI/CD
 https://www.youtube.com/watch?v=lweDf3_q-sk

@@ -32,6 +32,15 @@ docker run -it -v "ayush:/app/models" virtualcode27/test-image (Named Volume)
 docker compose up --build
 docker compose down
 
+=== kubernetes ===
+kubectl config current-context *Are you on prod? Check first
+kubectl get pods *Who's alive, who's dead
+kubectl describe pod <pod> *Why it died
+kubectl logs <pod> --previous *Its last words
+kubectl top pod *Who's eating all memory. Needs Metrics Server
+kubectl rollout undo deploy/<name> *Swallow your ego, go back
+kubectl rollout status deploy/<name> ..did the rollback finish
+
 === redis ===
 
 ## Caching

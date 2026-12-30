@@ -87,3 +87,12 @@ async (job) => { const email = job.data.email; await sendEmail(email); },
 
 Dockerfile will make a image for server,
 and that image will be used.
+
+monolith
+
+
+microservices
+user >> apiGateway |- auth service
+                   |- product service
+                   |- order service
+

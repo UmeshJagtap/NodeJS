@@ -88,4 +88,15 @@ https://aistudio.google.com/onboarding
 https://aistudio.google.com/api-keys
 npx skills add google-gemini/gemini-skills --skill gemini-api-dev
 
-get the input setup 30:49
+Note : On model: 'gemini-3.5-flash',model: 'gemini-helium', 
+!!! role 'system' not supported in this model, so we will use a different approach to simulate the assistant behavior.
+
+
+[ user ]    ---->    [ LLM ]
+no access of Realtime data
+no memory
+
+AI agent >> LLM + Realtime data + Memory + action
+to implement this we have Lang Chain, Lang LangGraph
+
+46:01

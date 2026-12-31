@@ -16,5 +16,14 @@ vsCode Extensions : REST Client
 How Docker, Kubernetes, Redis, Kafka & Prometheus Fit Together in One Application
 -- https://www.youtube.com/watch?v=h3St8AXYwCs
 
-Complete Agentic AI Course From Scratch 🔥 | JavaScript, LLMs, LangChain, LangGraph, RAG & MCP
+NEW > Complete Agentic AI Course From Scratch 🔥 | JavaScript, LLMs, LangChain, LangGraph, RAG & MCP
 -- https://youtu.be/eynUbHweaQM
+
+API Design and Architecture -Backend Engineering Intro ( Caleb Curry )
+-- https://www.youtube.com/watch?v=XvFmUE-36Kc&list=PL_c9BZzLwBRIHUNeoywVJXViXGEsk6PDr&index=1
+
+Complete Backend Software Engineer Mind Map - Everything You Need to Know (2 HOURS!)
+-- https://www.youtube.com/watch?v=oVfw8Oj-uH8
+
+Backend from first principles
+-- https://www.youtube.com/watch?v=0Rwb4Xmlcwc&list=PLui3EUkuMTPgZcV0QhQrOcwMPcBCcd_Q1

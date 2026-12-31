@@ -87,3 +87,5 @@ Generate API keys
 https://aistudio.google.com/onboarding
 https://aistudio.google.com/api-keys
 npx skills add google-gemini/gemini-skills --skill gemini-api-dev
+
+get the input setup 30:49
